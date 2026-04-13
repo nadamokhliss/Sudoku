@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudoku Web Game</title>
+    <meta name="description" content="A premium, browser-based Sudoku puzzle game.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Sudoku</h1>
+            <div class="level-indicator">Level: <span id="currentLevel">Easy</span></div>
+        </header>
+
+        <main>
+            <div id="sudoku-board" class="board"></div>
+
+            <div class="numpad">
+                <button class="num-btn" data-val="1">1</button>
+                <button class="num-btn" data-val="2">2</button>
+                <button class="num-btn" data-val="3">3</button>
+                <button class="num-btn" data-val="4">4</button>
+                <button class="num-btn" data-val="5">5</button>
+                <button class="num-btn" data-val="6">6</button>
+                <button class="num-btn" data-val="7">7</button>
+                <button class="num-btn" data-val="8">8</button>
+                <button class="num-btn" data-val="9">9</button>
+                <button class="num-btn action-btn" data-action="erase">Erase</button>
+            </div>
+        </main>
+        
+        <div id="completion-modal" class="modal hidden">
+            <div class="modal-content">
+                <h2>Level Complete!</h2>
+                <p>Great job! Ready for the next challenge?</p>
+                <button id="next-level-btn" class="primary-btn">Next Level</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
